@@ -1,0 +1,6 @@
+streamlit
+pypdf
+chromadb
+groq
+pysqlite3-binary; sys_platform == "linux"
+
